@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Instagram, Facebook, Pinterest, Mail } from 'lucide-react';
+import { Mail, Github, Youtube } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -36,28 +36,28 @@ const Footer = () => {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-accent transition-colors"
+                className="hover:text-accent transition-colors text-sm font-medium"
                 aria-label="Instagram"
               >
-                <Instagram size={20} />
+                Instagram
               </a>
               <a
                 href="https://facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-accent transition-colors"
+                className="hover:text-accent transition-colors text-sm font-medium"
                 aria-label="Facebook"
               >
-                <Facebook size={20} />
+                Facebook
               </a>
               <a
                 href="https://pinterest.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-accent transition-colors"
+                className="hover:text-accent transition-colors text-sm font-medium"
                 aria-label="Pinterest"
               >
-                <Pinterest size={20} />
+                Pinterest
               </a>
               <a
                 href="mailto:hello@artstudio.com"

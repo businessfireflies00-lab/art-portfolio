@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, Instagram, Facebook, Pinterest } from 'lucide-react';
+import { Mail, Globe } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -122,28 +122,28 @@ const Contact = () => {
                   href="https://instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors"
+                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors text-sm font-medium text-accent"
                   aria-label="Instagram"
                 >
-                  <Instagram size={24} className="text-accent" />
+                  IG
                 </a>
                 <a
                   href="https://facebook.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors"
+                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors text-sm font-medium text-accent"
                   aria-label="Facebook"
                 >
-                  <Facebook size={24} className="text-accent" />
+                  FB
                 </a>
                 <a
                   href="https://pinterest.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors"
+                  className="w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-soft-pink/30 transition-colors text-sm font-medium text-accent"
                   aria-label="Pinterest"
                 >
-                  <Pinterest size={24} className="text-accent" />
+                  PI
                 </a>
               </div>
             </div>
