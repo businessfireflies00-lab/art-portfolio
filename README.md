@@ -1,73 +1,124 @@
-# React + TypeScript + Vite
+# Art Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal art portfolio website built with React, Vite, and Tailwind CSS. Designed for the North American market with Etsy integration.
 
-Currently, two official plugins are available:
+## 🎨 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Home Page**: Hero section, featured collection, artist preview, testimonials
+- **Gallery**: Masonry grid layout with category filtering
+- **Shop**: Product listings with Etsy purchase links
+- **About**: Artist bio, creative process, and materials information
+- **Contact**: Contact form and social media links
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React + Vite + TypeScript
+- **Styling**: Tailwind CSS (custom color palette)
+- **Routing**: React Router
+- **Animation**: Framer Motion
+- **Icons**: Lucide React
+- **Deployment**: Vercel
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+```bash
+# Install dependencies
+npm install
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+# Start development server
+npm run dev
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Build for production
+npm run build
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Preview production build
+npm run preview
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📁 Project Structure
+
+```
+src/
+├── components/
+│   └── layout/
+│       ├── Header.tsx
+│       └── Footer.tsx
+├── pages/
+│   ├── Home.tsx
+│   ├── Gallery.tsx
+│   ├── Shop.tsx
+│   ├── About.tsx
+│   └── Contact.tsx
+├── data/
+│   └── products.ts
+├── styles/
+│   └── index.css
+└── main.tsx
+```
+
+## 🎨 Customization
+
+### Update Products/Artworks
+
+Edit `src/data/products.ts`:
+
+```typescript
+export const products: Product[] = [
+  {
+    id: '1',
+    title: 'Your Product',
+    description: 'Description',
+    price: 24.99,
+    category: 'print',
+    images: ['/images/products/your-image.jpg'],
+    etsyUrl: 'https://etsy.com/listing/...',
+    inStock: true,
+  },
+  // ...
+];
+```
+
+### Update Branding
+
+1. **Logo/Edit**: `src/components/layout/Header.tsx`
+2. **Footer**: `src/components/layout/Footer.tsx`
+3. **Colors**: `tailwind.config.js`
 
 ```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
+theme: {
+  extend: {
+    colors: {
+      'canvas': '#faf9f6',
+      'charcoal': '#2c2c2c',
+      'accent': '#c9a77c',
+      'soft-pink': '#f5e6e0',
     },
   },
-])
+}
 ```
+
+## 🌐 Deployment
+
+This project is configured for Vercel deployment.
+
+### Deploy to Vercel
+
+1. Push code to GitHub
+2. Visit [vercel.com/new](https://vercel.com/new)
+3. Import your repository
+4. Deploy!
+
+### Manual Deployment
+
+```bash
+npm install -g vercel
+vercel
+```
+
+## 📝 License
+
+© 2026 Art Studio. All rights reserved.
+
+---
+
+Made with ❤️ using React + Vite
